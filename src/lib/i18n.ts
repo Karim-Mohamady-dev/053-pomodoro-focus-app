@@ -4,8 +4,8 @@ import ar from '../../locales/ar/common.json'
 export type Lang = 'en' | 'ar'
 
 const dicts: Record<Lang, Record<string, string>> = {
-  en: en as Record<string, string>,
-  ar: ar as Record<string, string>,
+  en: en as unknown as Record<string, string>,
+  ar: ar as unknown as Record<string, string>,
 }
 
 export function translate(lang: Lang, key: string): string {

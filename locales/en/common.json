@@ -1,1 +1,262 @@
-{"activeTask":"Active task","addTask":"Add task","appName":"Focusly","appTagline":"Focus in short sessions, rest on purpose","arabic":"العربية","autoBreaks":"Start breaks automatically","autoFocus":"Start focus automatically after a break","breakDone":"Break finished. Ready to focus again.","cancel":"Cancel","close":"Close","completed":"Done","currentStreak":"Day streak","days":"days","delete":"Delete","deleteConfirm":"Delete this task? This cannot be undone.","demoNote":"Demo data is shown until you add your own tasks.","english":"English","focusMinutes":"Focus length (minutes)","focusSession":"Focus session","footerNote":"Your timer, tasks and statistics stay in this browser only.","language":"Language","longMinutes":"Long break (minutes)","markTodo":"Mark as todo","minutesShort":"min","minutesToday":"Focus minutes today","modeFocus":"Focus","modeLong":"Long break","modeShort":"Short break","noSessionsBody":"Start your first focus session and it will show up here.","noSessionsYet":"No sessions yet","noTasks":"No tasks yet","noTasksBody":"Add your first task above to plan your focus sessions.","pause":"Pause","pomodoros":"sessions","reset":"Reset","resume":"Resume","saveSettings":"Save settings","sessionDone":"Session finished. Take a break.","sessionsBeforeLong":"Sessions before a long break","sessionsToday":"Sessions today","setActive":"Set as active","settingsError":"Enter numbers between 1 and 120.","settingsSaved":"Settings saved.","settingsTitle":"Timer settings","shortMinutes":"Short break (minutes)","skip":"Skip","skipToContent":"Skip to content","sound":"Play a sound when a session ends","start":"Start","tabSettings":"Settings","tabStats":"Statistics","tabTasks":"Tasks","tabTimer":"Timer","taskPlaceholder":"What do you want to focus on?","taskRequired":"Write a task name first.","tasksBody":"Add what you want to work on. Pick one task and the timer counts its sessions.","tasksTitle":"Focus tasks","totalSessions":"Total sessions","weekTitle":"Last 7 days"}
+{
+  "nav": {
+    "product": "Product",
+    "features": "The block",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Start a block",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "25, 50 or 90 minutes",
+    "title": "A focus timer that knows what you were doing",
+    "subtitle": "Start a block, name the one thing you are doing, and Quietblock closes the tabs you asked it to close. At the end it writes down what you finished, so Friday's report is not a guess.",
+    "proof": "Named blocks · site blocking · a written log",
+    "trust": "8,900 people run 4 blocks a day",
+    "photoAlt": "A laptop and notebook in a dim room",
+    "caption": "One block, one thing, written down"
+  },
+  "panel": {
+    "label": "Today's log",
+    "note": "The log is the point: at the end of the week you have a record, not a feeling.",
+    "items": [
+      {
+        "name": "09:10 · 50m",
+        "meta": "Wrote the pricing section",
+        "value": "Done"
+      },
+      {
+        "name": "10:15 · 25m",
+        "meta": "Answered the supplier thread",
+        "value": "Done"
+      },
+      {
+        "name": "11:00 · 50m",
+        "meta": "Interrupted twice · 31m focused",
+        "value": "31m"
+      },
+      {
+        "name": "13:30 · 90m",
+        "meta": "Draft of the proposal",
+        "value": "Running"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "8,900",
+        "label": "people running about 4 blocks a day"
+      },
+      {
+        "value": "3",
+        "label": "block lengths, no custom timers to fiddle with"
+      },
+      {
+        "value": "41m",
+        "label": "median focused time per 50-minute block"
+      },
+      {
+        "value": "1",
+        "label": "line in the log per block"
+      }
+    ],
+    "note": "Interruptions are counted, not hidden, so the log tells the truth about the day."
+  },
+  "problem": {
+    "eyebrow": "Why Quietblock",
+    "title": "A timer alone changes nothing",
+    "text": "You start 25 minutes, answer a message at minute four, and the timer keeps counting as if nothing happened. At the end of the day you cannot say what you did.",
+    "items": [
+      {
+        "title": "The block has a subject",
+        "text": "You name it before you start, so the timer is attached to a task, not to the idea of focus."
+      },
+      {
+        "title": "Interruptions counted",
+        "text": "Leave the app and it says so, and the block's focused minutes are lower than the timer's."
+      },
+      {
+        "title": "A log you can use",
+        "text": "One line per block, exportable, which is what a weekly report actually needs."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "The block",
+    "title": "What a block does",
+    "items": [
+      {
+        "title": "Three lengths",
+        "text": "25, 50 or 90 minutes. No custom timer, because tuning the timer is procrastination."
+      },
+      {
+        "title": "Site blocking",
+        "text": "A list you write once: the four sites that eat the block, blocked until it ends."
+      },
+      {
+        "title": "Interruption count",
+        "text": "Each time you leave the app it is recorded, and the log shows the focused minutes."
+      },
+      {
+        "title": "Break that ends",
+        "text": "Five or ten minutes with a visible end, so the break does not become the afternoon."
+      },
+      {
+        "title": "Weekly record",
+        "text": "Blocks per day, focused minutes, and the subjects you actually worked on."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "The interface and the log, in both."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Three steps",
+    "items": [
+      {
+        "title": "Name the thing",
+        "text": "One line: what you are doing in this block. It becomes the log entry."
+      },
+      {
+        "title": "Pick a length",
+        "text": "25 if you are avoiding it, 50 for real work, 90 for writing."
+      },
+      {
+        "title": "Read the log at five",
+        "text": "Focused minutes and subjects. If the day was fragmented, you will see it."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Users",
+    "title": "What changed",
+    "items": [
+      {
+        "quote": "The focused-minutes number was the shock. A 50-minute block with two interruptions is 31 minutes, and I had been counting it as 50.",
+        "name": "Tarek Nabil",
+        "role": "Consultant",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Friday's report now takes ten minutes because the log already says what I did all week.",
+        "name": "Mona Ashraf",
+        "role": "Freelance writer",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per person",
+    "subtitle": "Free for three blocks a day. Paid removes the limit and keeps the history.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "two months free",
+    "note": "Prices in EGP. Cancel any time.",
+    "popular": "Most people",
+    "tiers": [
+      {
+        "name": "Free",
+        "desc": "Three blocks",
+        "priceMonthly": "EGP 0",
+        "priceYearly": "EGP 0",
+        "period": "forever",
+        "features": [
+          "3 blocks a day",
+          "Site blocking",
+          "Interruption count",
+          "Arabic and English"
+        ],
+        "cta": "Start a block"
+      },
+      {
+        "name": "Full",
+        "desc": "No limit",
+        "priceMonthly": "EGP 110",
+        "priceYearly": "EGP 1,100",
+        "period": "per month",
+        "features": [
+          "Unlimited blocks",
+          "Weekly record",
+          "CSV export",
+          "Break timers"
+        ],
+        "cta": "Start a block"
+      },
+      {
+        "name": "Team",
+        "desc": "Shared reporting",
+        "priceMonthly": "EGP 260",
+        "priceYearly": "EGP 2,600",
+        "period": "per person",
+        "features": [
+          "Team log",
+          "Private by default",
+          "Admin controls",
+          "Named onboarding"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you start",
+    "items": [
+      {
+        "q": "Does it block apps on my phone?",
+        "a": "It blocks sites in the browser on desktop. Phone blocking depends on the system's own screen-time controls, which Quietblock links to."
+      },
+      {
+        "q": "Can my manager see my log?",
+        "a": "Only if you join a team and turn sharing on. Individual logs are private by default."
+      },
+      {
+        "q": "Why no custom timer length?",
+        "a": "Because adjusting the timer is the most popular way to avoid the work. Three lengths is enough."
+      }
+    ]
+  },
+  "final": {
+    "title": "Start a block",
+    "text": "Name the thing, pick a length, and let the log tell the truth at five o'clock.",
+    "cta": "Start a block",
+    "note": "Free for 3 blocks a day · No card · Arabic and English",
+    "photoAlt": "A cup of coffee beside a closed notebook"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Start a block",
+    "errorRequired": "Enter your email to get the app link.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The app link is on its way.",
+    "privacyNote": "We use your email for the app link only."
+  },
+  "footer": {
+    "tagline": "Focus blocks with a subject, a site blocklist and a log that counts the interruptions instead of hiding them.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo product notice. Quietblock keeps your log locally unless you join a team.",
+    "termsText": "This is a demo product notice. Paid plans are monthly or yearly and cancellable any time."
+  },
+  "cookie": {
+    "text": "We use cookies to keep your log open and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo product",
+    "backTop": "Back to top"
+  }
+}

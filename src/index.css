@@ -1,63 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=PT+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Kufam:wght@400;600&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Poppins', system-ui, sans-serif;
-  --color-accent: #d94848;
-  --color-accent-dark: #a83232;
-  --color-accent-soft: #fdecec;
+  --font-display: 'Comfortaa', 'Kufam', system-ui, sans-serif;
+  --font-sans: 'PT Sans', 'Kufam', system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+  --color-paper: #171a1c;
+  --color-panel: #1f2326;
+  --color-ink: #f4f1e8;
+  --color-muted: #9aa1a6;
+  --color-line: #2c3134;
+  --color-accent: #f2c14e;
+  --color-onaccent: #1a1509;
+  --radius: 10px;
 }
 
-html {
-  font-family: var(--font-sans);
-}
-
-body {
-  background-color: #faf8f6;
-  color: #181818;
-}
-
-h1, h2, h3 {
-  text-wrap: balance;
-}
-
-p, span, label {
-  text-wrap: pretty;
-}
-
-button, a, input, select, textarea {
-  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-button:active, a:active {
-  transform: scale(0.98);
-}
-
-:focus-visible {
-  outline: 2px solid #d94848;
-  outline-offset: 2px;
-}
-
-.heading-1 { font-size: 3.75rem; line-height: 1; font-weight: 600; }
-.heading-3 { font-size: 2.25rem; line-height: 2.5rem; font-weight: 600; }
-.heading-5 { font-size: 1.5rem; line-height: 2rem; font-weight: 600; }
-.title-1 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 500; }
-.title-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
-.body-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 400; }
-.body-5 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
-.caption-2 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; }
-.caption-4 { font-size: 0.75rem; line-height: 1rem; font-weight: 500; }
-
-.hero-gradient {
-  background: linear-gradient(to left, #ffffff, #9b9b9b);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
-}
+html { scroll-behavior: smooth; }
+body { background-color: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; font-weight: 600; }
+p { text-wrap: pretty; }
+html[dir='rtl'] body { font-family: 'Kufam', system-ui, sans-serif; }
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3 { font-family: 'Kufam', system-ui, sans-serif; letter-spacing: 0; }
+.mono { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+html[dir='rtl'] .mono { font-family: 'Kufam', system-ui, sans-serif; letter-spacing: 0; text-transform: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
